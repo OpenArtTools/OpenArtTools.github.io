@@ -95,7 +95,7 @@ Si vuelves a abrir la misma herramienta con un documento en curso, la plataforma
 
 **La plataforma no almacena tus datos.** Viven en la pestaña; al cerrarla, desaparecen de la plataforma. Solo salen si **tú** exportas o descargas un archivo.
 
-Detalle completo: [PRIVACY.md](PRIVACY.md).
+Detalle completo: [PRIVACY.md](./docs/PRIVACY.md).
 
 ---
 
@@ -104,7 +104,7 @@ Detalle completo: [PRIVACY.md](PRIVACY.md).
 Puedes comprobar en el código que no hay cuentas cloud, telemetría ni `localStorage` para tus datos.
 
 - En la interfaz: franja de transparencia + página **Transparencia**
-- En el repo: [AUDITABILITY.md](AUDITABILITY.md)
+- En el repo: [AUDITABILITY.md](./docs/AUDITABILITY.md)
 
 ---
 
@@ -112,7 +112,7 @@ Puedes comprobar en el código que no hay cuentas cloud, telemetría ni `localSt
 
 Open Art Tools lo desarrolla Gerard de forma **voluntaria**, sin cobros ni suscripciones. Una aportación **opcional** ayuda a dedicarle más tiempo al proyecto. Nunca es obligatoria ni desbloquea funciones.
 
-Detalle: [SUPPORT.md](SUPPORT.md).
+Detalle: [SUPPORT.md](./docs/SUPPORT.md).
 
 ---
 
@@ -127,9 +127,9 @@ Las plantillas **no han sido revisadas por abogados** ni por profesionales del d
 | Archivo | Contenido |
 |---------|-----------|
 | [README.md](README.md) | Qué es la plataforma y cómo usarla (este archivo) |
-| [PRIVACY.md](PRIVACY.md) | Privacidad: qué se guarda, qué no, y tus archivos |
-| [AUDITABILITY.md](AUDITABILITY.md) | Cómo auditar el código y las promesas |
-| [SUPPORT.md](SUPPORT.md) | Apoyo voluntario: qué es y qué no es |
+| [PRIVACY.md](./docs/PRIVACY.md) | Privacidad: qué se guarda, qué no, y tus archivos |
+| [AUDITABILITY.md](./docs/AUDITABILITY.md) | Cómo auditar el código y las promesas |
+| [SUPPORT.md](./docs/SUPPORT.md) | Apoyo voluntario: qué es y qué no es |
 | [LICENSE](LICENSE) | Licencia AGPL-3.0-or-later (texto legal) |
 | [NOTICE](NOTICE) | Autoría, origen y obligaciones en lenguaje claro |
 | [COPYRIGHT](COPYRIGHT) | Autoría |

@@ -93,5 +93,5 @@ Contacto de quien lo desarrolla (por defecto): https://bygerardvisuals.com/
 
 ## Relacionado
 
-- Privacidad general: [PRIVACY.md](PRIVACY.md)
+- Privacidad general: [PRIVACY.md](./PRIVACY.md)
 - Guía de la plataforma: [README.md](README.md)

@@ -74,7 +74,7 @@ Hay **dos tipos**, con funciones distintas:
 
 1. **Archivos** de perfil (`.json`) o borrador (`.html`) que descargas.
 2. **Exportaciones** del documento: PDF (vía diálogo de impresión / guardar), HTML o TXT.
-3. Si usas el apartado de **apoyo voluntario** y hay un enlace de pago, sales a un **proveedor externo** (PayPal u otro). Ahí aplican sus condiciones; Open Art Tools no procesa el pago ni guarda datos de donación. Ver [SUPPORT.md](SUPPORT.md).
+3. Si usas el apartado de **apoyo voluntario** y hay un enlace de pago, sales a un **proveedor externo** (PayPal u otro). Ahí aplican sus condiciones; Open Art Tools no procesa el pago ni guarda datos de donación. Ver [SUPPORT.md](./SUPPORT.md).
 
 La plataforma **no envía** el contenido de tus formularios a servidores propios.
 
@@ -98,13 +98,13 @@ No hay fichero de “mis clientes” dentro de la plataforma.
 - Franja de **transparencia** (siempre visible)
 - Franja de **sesión**: aviso de borrado al cerrar; botón de descargar borrador cuando hay documento en curso
 - Página **Transparencia** en la navegación
-- Enlaces a este archivo y a [AUDITABILITY.md](AUDITABILITY.md)
+- Enlaces a este archivo y a [AUDITABILITY.md](./AUDITABILITY.md)
 
 ---
 
 ## Cómo comprobarlo tú mismo
 
-Cualquiera puede auditar el código. Guía práctica: [AUDITABILITY.md](AUDITABILITY.md).
+Cualquiera puede auditar el código. Guía práctica: [AUDITABILITY.md](./AUDITABILITY.md).
 
 Repositorio: https://github.com/OpenArtTools/OpenArtTools.github.io
 
@@ -112,7 +112,7 @@ Repositorio: https://github.com/OpenArtTools/OpenArtTools.github.io
 
 ## Licencia del software (no de tus documentos)
 
-El **código** de Open Art Tools está bajo **AGPL-3.0-or-later**. Eso protege la autoría de Gerard Valls Montaño y obliga a compartir el origen y el código en los términos de la licencia. Ver [LICENSE](LICENSE) y [NOTICE](NOTICE).
+El **código** de Open Art Tools está bajo **AGPL-3.0-or-later**. Eso protege la autoría de Gerard Valls Montaño y obliga a compartir el origen y el código en los términos de la licencia. Ver [LICENSE](../LICENSE) y [NOTICE](../NOTICE).
 
 Eso **no** significa que la plataforma se quede con los textos o datos que **tú** generas en un contrato: esos salen solo si tú los exportas o descargas, según lo descrito arriba.
 

@@ -1,8 +1,8 @@
 # Auditoría
 
-Open Art Tools es **open source** bajo la licencia [AGPL-3.0-or-later](LICENSE).
+Open Art Tools es **open source** bajo la licencia [AGPL-3.0-or-later](../LICENSE).
 
-La autoría de **Gerard Valls Montaño** debe conservarse. Las obligaciones de atribución, origen y copyleft están resumidas en [NOTICE](NOTICE).
+La autoría de **Gerard Valls Montaño** debe conservarse. Las obligaciones de atribución, origen y copyleft están resumidas en [NOTICE](../NOTICE).
 
 Cualquiera debería poder verificar **qué hace** la plataforma y, sobre todo, **qué no hace**.
 
@@ -81,9 +81,9 @@ Si algo de lo anterior aparece donde no debería, es una señal para investigar.
 | `src/storage/draft.ts` | Borrador de documento: descargar / cargar `.html` (legible; JSON embebido para recarga) |
 | `src/storage/jsonFile.ts` | Utilidades compartidas de lectura/escritura de JSON |
 | `src/export/pdf.ts` | Exportación PDF (iframe de impresión con sandbox) / HTML (CSP) / TXT |
-| `PRIVACY.md` | Política de privacidad en lenguaje claro |
-| `SUPPORT.md` | Apoyo voluntario |
-| `README.md` | Guía general de la plataforma |
+| `docs/PRIVACY.md` | Política de privacidad en lenguaje claro |
+| `docs/SUPPORT.md` | Apoyo voluntario |
+| `../README.md` | Guía general de la plataforma |
 
 ---
 
@@ -150,4 +150,4 @@ El build de Pages usa `VITE_BASE=/`.
 
 https://github.com/OpenArtTools/OpenArtTools.github.io
 
-Licencia y autoría: [LICENSE](LICENSE), [NOTICE](NOTICE), [COPYRIGHT](COPYRIGHT).
+Licencia y autoría: [LICENSE](../LICENSE), [NOTICE](../NOTICE), [COPYRIGHT](COPYRIGHT).

@@ -4,3 +4,8 @@ dist
 *.local
 .vscode
 .idea
+
+# Ordenación local Cursor (no subir)
+00. Chats y agentes/
+00. LEEME.md
+
